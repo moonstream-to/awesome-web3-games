@@ -54,6 +54,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
  - [Phantasma](https://www.phantasma.online/) - an expansive open-world MMO with action, adventure, fishing, and woodcutting. You play as a ghost in the Etherworld, battle monsters, connect with friends, and master mystical skills. Game's NFTs are multichain: BNBChain, Polygon, Ethereum, Avalanche, Harmony One, Fantom, and Cronos. `PC/Mac` `playable early access`
 - [Stella Fantasy](https://www.stellafantasy.io/) - for fans of Genshin Impact, this is an anime style action RPG with PvP and PvE. Explore, gather, craft, team up with other players, battle. Runs on Binance Smart Chain. `PC` `playable`
 - [Star Atlas](https://staratlas.com/) - a grand strategy space exploration game with combat and politics. A virtual gaming metaverse with three main fractions - humans, aliens, and androids. Runs on Solana. `PC` `in development` `pre-alpha`
+- [Veilbound](https://veilbound.gg/) - a free-to-play 3D fantasy MMORPG that runs instantly in the browser: nine classes, real-time combat, hand-crafted dungeons, a PvP arena, crafting, and companion pets, with a play-and-earn $VEIL token economy. Runs on Solana. `browser game` `playable`
 
 ## MOBA
 - [WILDCARD](https://www.wildcardgame.com/) - a PVP collectible card based MOBA. You choose a champoion and then assemble decks of collectible creatures to fight with other players in arenas. Game's NFTs are on Polygon. `playable`
