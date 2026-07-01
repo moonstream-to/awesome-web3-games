@@ -27,6 +27,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
 
 ## Arcade
 - [Arcadia](https://arcadia.fun/) - a game arcade with fun hyper-casual games and tournaments. Aimed to create a community-owned gaming universe. Runs on Polygon. `browser game` `playable`
+- [Block Lottos](https://blocklottos.com/games) - a pick-number blockchain lottery game where players buy tickets with wallet-signed transactions and can inspect public draw data. Runs on Polygon and Base. `browser game` `playable`
 - [Loot Survivor](https://survivor.realms.world/) - the first Play2Die game, where you create a character to explore game levels that get progressively harder. There are character classes, inventory items, and highscores. Developed by Realms on Starknet. `fully on-chain` `browser game` `playable`
 
  ## Combat
