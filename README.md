@@ -96,6 +96,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
   - [Parallel](https://parallel.life/) - for fans of Hearthstone, a sci-fi themed competitive oriented game with five factions that you can play as. Game's on Ethereum. `PC` `in development` `alpha`
   - [Shardbound](https://www.shardbound.com/) - a free-to-play multiplayer collectible tactics game. Craft card decks and defeat other players. Runs on Immutable. `PC` `in development`
   - [Splinterlands](https://splinterlands.com/) - build your own decks and strategize for each battle, easy to start hard to master, free-to-play mode. Game uses HIVE blockchain, has cross-compatibility with other blockchains (Ethereum, WAX). `PC/mobile game` `playable`
+  - [Stellarch](https://stellarch.io) - a deterministic trading card game where you draft a 7-card team and a seeded-RNG engine resolves the battle, so every match replays identically from its seed and anyone can verify the result. You own your cards on-chain. The game is on the Hive blockchain. `browser game` `in development`
 
 
 [🔺Back to top](#awesome-web3-games)
