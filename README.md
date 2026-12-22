@@ -93,6 +93,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
 
 ## Trading Card Game
   - [Cross The Ages](https://www.crosstheages.com/) - a free-to-play collectible card game based in a world where fantasy and sci-fi collide. Build your deck and fight in the arena. The game has physical collectible cards and NFTs. Game's marketplace is on ImmutableX. `mobile/PC game` `playable`
+  - [Kerma](https://kerma.site/) - a browser card battler where 40 real companies are the cards and each US market close changes their stats; first to 5 knockouts on a 3D board wins. Free to play; an optional Competitive mode stakes decks of stock-backed vault cards. Runs on Base. `browser game` `playable`
   - [Parallel](https://parallel.life/) - for fans of Hearthstone, a sci-fi themed competitive oriented game with five factions that you can play as. Game's on Ethereum. `PC` `in development` `alpha`
   - [Shardbound](https://www.shardbound.com/) - a free-to-play multiplayer collectible tactics game. Craft card decks and defeat other players. Runs on Immutable. `PC` `in development`
   - [Splinterlands](https://splinterlands.com/) - build your own decks and strategize for each battle, easy to start hard to master, free-to-play mode. Game uses HIVE blockchain, has cross-compatibility with other blockchains (Ethereum, WAX). `PC/mobile game` `playable`
