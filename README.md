@@ -92,6 +92,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
 - [Doomsday: Settlers of the Wasteland](https://doomsday.ffg.com/home) - game built with scarcity and natural cycles of boom and bust as core mechanics. It's split into two distinct phases, Renaissance and Dark Age. Settlements must be mined during the Renaissance, and then compete to survive Disasters the Dark Age to win an ETH prize pot. Runs on Ethereum. `fully on-chain` `browser game` `playable`
 
 ## Trading Card Game
+  - [Celery](https://celery.trade/) - collect eight NFT cards of the same quality, one for each position, or trade them on BNB Smart Chain. Random draws cost BNB (18+). `browser` `playable`
   - [Cross The Ages](https://www.crosstheages.com/) - a free-to-play collectible card game based in a world where fantasy and sci-fi collide. Build your deck and fight in the arena. The game has physical collectible cards and NFTs. Game's marketplace is on ImmutableX. `mobile/PC game` `playable`
   - [Parallel](https://parallel.life/) - for fans of Hearthstone, a sci-fi themed competitive oriented game with five factions that you can play as. Game's on Ethereum. `PC` `in development` `alpha`
   - [Shardbound](https://www.shardbound.com/) - a free-to-play multiplayer collectible tactics game. Craft card decks and defeat other players. Runs on Immutable. `PC` `in development`
