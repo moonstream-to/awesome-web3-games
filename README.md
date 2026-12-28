@@ -66,6 +66,7 @@ Before adding a game, please read [the contributing guide](https://github.com/mo
 
 ## RPG
 - [ChronoForge](https://chronoforge.gg/) - a multiplayer Action RPG built on ImmutableX. It has raids and quests, strategic PvP and procedurally generated dungeons. You can also build and upgrade your settlement. `PC` `in development`
+- [ChronoRaid Arena](https://chronoraid.com/) - an open-source 90-second tactical World Boss Raid action RPG on Sonic and Kaia with cooperative raid pacts, elemental relic crafting, and daily on-chain bounty pools. `browser` `mobile` `Telegram Mini App` `playable`
 - [Kamigotchi](https://twitter.com/kamigotchiworld) - a pet RPG game by Asphodel Labs. It's an always online completely on-chain game where you travel through Kamigotchi wowrld with your Kamigotchi pets that have different stats and types. Minting is on Optimism. `fully on-chain` `in development`
 - [Phantom Galaxies](https://phantomgalaxies.com/) - is an expansive online multiplayer sci-fi mecha action-RPG. The game is on Polygon but has a non-web3 version. `PC game` `early access`
 - [Pirate Nation](https://piratenation.game/) - an RPG where you build your ship, recruit your crew, and battle your way across the isles to become the top pirate. Game's NFTs are on Ethereum; gameplay will be on Arbitrum Nova. `fully on-chain` `browser game` `playable beta`
